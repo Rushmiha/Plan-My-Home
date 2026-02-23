@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plan My Home - Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER WITH JPG LOGO -->
+<header class="main-header">
+
+  <div class="logo-container">
+    <img src="logo.jpg" alt="Plan My Home Logo" class="logo-img">
+
+    <h1 class="logo-text">Plan My Home</h1>
+  </div>
+
+  <span class="blink">Secure Login</span>
+
+</header>
+<section class="slider-section">
+
+  <div class="slider">
+
+    <div class="slides">
+      <img src="img1.jpeg" alt="Plan Design">
+      <img src="img2.jpeg" alt="Interior Planning">
+      <img src="img3.jpeg" alt="Blueprint">
+      <img src="img4.jpeg" alt="Modern House">
+    </div>
+
+    <button class="prev" onclick="moveSlide(-1)">❮</button>
+    <button class="next" onclick="moveSlide(1)">❯</button>
+
+  </div>
+
+</section>
+
+
+<div class="container">
+
+  <!-- LEFT LOGIN SECTION -->
+  <div class="login-section">
+
+    <h1>Welcome Back</h1>
+    <p class="subtitle">Manage your home expenses and services easily.</p>
+
+    <form class="login-form">
+
+      <label>Email / Phone</label>
+      <input type="text" placeholder="Enter email or phone" required>
+
+      <label>Password</label>
+      <input type="password" placeholder="Enter password" required>
+
+      <div class="row">
+        <label><input type="checkbox"> Remember me</label>
+        <a href="#" class="forgot">Forgot?</a>
+      </div>
+
+      <label>Login As</label>
+      <select required>
+        <option>Home Owner</option>
+        <option>Contractor</option>
+        <option>Interior Designer</option>
+        <option>Supplier</option>
+      </select>
+
+      <button type="submit">Login</button>
+
+      <p class="register">
+        New user? <a href="#">Create account</a>
+      </p>
+
+    </form>
+  </div>
+
+  <!-- RIGHT CAROUSEL SECTION -->
+  <div class="carousel-section">
+
+    <div class="carousel">
+      <div class="card active">
+        <h2>Track Expenses</h2>
+        <p>Monitor construction and interior costs.</p>
+      </div>
+
+      <div class="card">
+        <h2>Manage Workers</h2>
+        <p>Organize contractors and electricians.</p>
+      </div>
+
+      <div class="card">
+        <h2>Interior Planning</h2>
+        <p>Estimate materials and budgets.</p>
+      </div>
+
+      <div class="card">
+        <h2>Bills Tracking</h2>
+        <p>Track gas, electricity and monthly bills.</p>
+      </div>
+    </div>
+
+    <div class="dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Plan My Home | All Rights Reserved
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
